@@ -1,0 +1,17 @@
+{
+  "name": "jsplit-shards",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Byte-balanced JSONL shard splitter built on node built-ins",
+  "scripts": {
+    "split": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/",
+    "check": "node --experimental-strip-types --check src/cli.ts"
+  },
+  "author": "Cole Walsh",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
